@@ -1,0 +1,39 @@
+#header
+{
+    position: sticky;
+    top: 0%;
+}
+
+.mynav
+{
+    background: linear-gradient(90deg,rgb(41, 117, 122),rgb(70, 113, 206));
+}
+
+.fa-aws
+{
+    font-size: 3rem;
+    color: rgb(241, 241, 241);
+    transition: all 1s;
+}
+
+.fa-aws:hover
+{
+    transform: scale(1.5);
+    color: rgb(248, 252, 220);
+}
+
+#hero
+{
+    background: linear-gradient(90deg,rgb(41, 117, 122),rgb(70, 113, 206));
+}
+
+#about
+{
+    background-color: rgb(243, 243, 245);
+}
+
+
+#footer
+{
+    background: linear-gradient(90deg,rgb(41, 117, 122),rgb(70, 113, 206));
+}
